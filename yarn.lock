@@ -8796,6 +8796,14 @@ __metadata:
   languageName: unknown
   linkType: soft
 
+"@strapi/audit-logs@workspace:packages/plugins/audit-logs":
+  version: 0.0.0-use.local
+  resolution: "@strapi/audit-logs@workspace:packages/plugins/audit-logs"
+  peerDependencies:
+    "@strapi/strapi": ^5.0.0
+  languageName: unknown
+  linkType: soft
+
 "@strapi/blocks-react-renderer@npm:1.0.2":
   version: 1.0.2
   resolution: "@strapi/blocks-react-renderer@npm:1.0.2"
@@ -9787,6 +9795,7 @@ __metadata:
     "@types/lodash": "npm:^4.14.191"
     "@types/node": "npm:18.19.24"
     "@types/nodemon": "npm:1.19.6"
+    "@types/semver": "npm:7.5.0"
     "@types/webpack-bundle-analyzer": "npm:4.7.0"
     "@types/webpack-hot-middleware": "npm:2.25.9"
     "@vitejs/plugin-react-swc": "npm:3.6.0"

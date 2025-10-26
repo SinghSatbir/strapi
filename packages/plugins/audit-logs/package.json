@@ -1,0 +1,29 @@
+{
+  "name": "@strapi/audit-logs",
+  "version": "0.1.0",
+  "description": "Audit logs plugin",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "strapi": {
+    "name": "audit-logs",
+    "displayName": "Audit Logs",
+    "description": "Store create/update/delete audit logs for content entries",
+    "kind": "plugin"
+  },
+  "exports": {
+    "./strapi-server": {
+      "types": "./dist/server/src/index.d.ts",
+      "source": "./server/src/index.ts"
+    }
+  },
+  "files": [
+    "server",
+    "dist"
+  ],
+  "scripts": {
+    "build": "npx tsc && Copy-Item package.json dist\\package.json"  
+  },
+  "peerDependencies": {
+    "@strapi/strapi": "^5.0.0"
+  }
+}
